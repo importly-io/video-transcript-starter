@@ -2,7 +2,7 @@
 
 Paste a YouTube, TikTok or podcast link and get the transcript, from a Next.js app you deploy on Vercel. Videos without captions are transcribed from the audio.
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fyyildiz%2Fvideo-transcript-starter&env=IMPORTLY_API_KEY&envDescription=Importly%20API%20key%20(free%20to%20try%2C%20no%20card%20required)&envLink=https%3A%2F%2Fwww.importly.io%2Fdashboard%2Fapi-key%3Futm_source%3Dvercel-template%26utm_medium%3Dtemplate%26utm_campaign%3Dtranscript-starter&project-name=video-transcript-starter&repository-name=video-transcript-starter)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fimportly-io%2Fvideo-transcript-starter&env=IMPORTLY_API_KEY&envDescription=Importly%20API%20key%20(free%20to%20try%2C%20no%20card%20required)&envLink=https%3A%2F%2Fwww.importly.io%2Fdashboard%2Fapi-key%3Futm_source%3Dvercel-template%26utm_medium%3Dtemplate%26utm_campaign%3Dtranscript-starter&project-name=video-transcript-starter&repository-name=video-transcript-starter)
 
 Transcript code that works on your laptop often fails once the app runs on a server: YouTube blocks datacenter IPs, and many videos have no captions. This starter calls the [Importly](https://www.importly.io/?utm_source=vercel-template&utm_medium=template&utm_campaign=transcript-starter) API from route handlers instead, so it keeps working after you deploy.
 
